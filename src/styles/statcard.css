@@ -1,0 +1,31 @@
+.stat-card {
+  padding: 25px;
+  border-radius: 15px;
+  color: white;
+}
+
+.stat-card h3 {
+  font-size: 20px;
+}
+
+.stat-card p {
+  font-size: 40px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.blue {
+  background: #2563eb;
+}
+
+.green {
+  background: #16a34a;
+}
+
+.yellow {
+  background: #ca8a04;
+}
+
+.red {
+  background: #dc2626;
+}

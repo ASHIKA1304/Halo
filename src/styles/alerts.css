@@ -1,0 +1,17 @@
+.alert {
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+.critical-alert {
+  background: #7f1d1d;
+}
+
+.warning-alert {
+  background: #854d0e;
+}
+
+.offline-alert {
+  background: #334155;
+}

@@ -1,0 +1,26 @@
+.settings-box {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 30px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.settings-box input,
+.settings-box select {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+}
+
+.settings-box button {
+  padding: 12px;
+  background: cyan;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}

@@ -1,0 +1,21 @@
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #020617;
+}
+
+.app-main {
+  margin-left: 250px;
+  flex: 1;
+  min-width: 0;
+  padding: 25px;
+  color: #f8fafc;
+}
+
+@media (max-width: 900px) {
+  .app-main {
+    margin-left: 0;
+    padding: 16px;
+    padding-top: 72px;
+  }
+}
